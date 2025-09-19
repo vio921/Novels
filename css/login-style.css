@@ -1,0 +1,102 @@
+body {
+    
+     width: 100%;
+    height: 100vh;
+    background-image: 
+    linear-gradient(to bottom , rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.4)),
+    url('../image/22-gigapixel-width-1920px.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    padding:0 40px;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+header {
+    height: 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 25px;
+}
+
+header nav ul li a {
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.7s;
+}
+
+header nav ul li a:hover {
+    color: rgb(87, 64, 45);
+    transform: scale(1.4);
+}
+
+form {
+    border: 1px solid #cccccc94;
+    border-radius: 20px;
+    width: 300px;
+    margin: 60px auto; 
+    padding: 20px;
+    text-align: center;
+    color: #fff;
+    backdrop-filter: blur(15px);
+    background-color: transparent;
+}
+
+
+input {
+    width: 94%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 20px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #ffffff94;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #63411d;
+    color: #fff;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #63471e;
+}
+
+p {
+    font-size: 14px;
+    margin-top: 30px;
+}
